@@ -18,7 +18,7 @@
 ---
 
 ## 🎯 Quick Links
-- [Main Repository](https://github.com/your-username/your-repo-name)
+- [Main Repository](https://github.com/SreeCharan153/ATM)
 - [README.md](../blob/main/README.md)
 
 ---
